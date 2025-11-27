@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Week 2 — Zelfstandige Verdieping</title>
+  <link href="./dist/output.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="stylesheet" href="assets/flexboxes.css">
+  <link rel="stylesheet" href="assets/nav.css">
+  <link rel="stylesheet" href="assets/typography.css">
+  <style>
+    :root { --accent: #7c3aed; --muted: #94a3b8; }
+    html, body { height: 100%; }
+    body { font-family: 'Poppins', system-ui, -apple-system, "Segoe UI", Roboto, Arial; background: linear-gradient(180deg,#0f172a 0%,#071024 70%); color: #e6eef6; }
+    a { text-decoration: none; }
+  </style>
+</head>
+<body class="antialiased min-h-screen">
+  <div class="min-h-screen max-w-5xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+    <!-- Left navigation -->
+    <aside class="md:col-span-1 bg-gradient-to-br from-slate-800/60 via-slate-900/40 to-transparent rounded-2xl p-6 border border-slate-700/40 shadow-lg sticky top-8">
+      <div class="flex items-center gap-3 mb-6">
+        <div class="w-10 h-10 bg-gradient-to-tr from-violet-500 to-pink-500 rounded-lg flex items-center justify-center text-white font-bold shadow">BP</div>
+        <div>
+          <h2 class="text-xl font-semibold">BP — Prototyping</h2>
+          <p class="text-xs text-slate-400">Kies een week om te bekijken</p>
+        </div>
+      </div>
+
+      <nav class="space-y-2">
+        <!-- ...existing code... -->
+        <a class="block px-3 py-2 rounded-lg hover:bg-white/5 transition flex items-center gap-3 text-sm font-medium text-slate-100" href="index.html">🏠 Home</a>
+        <a class="block px-3 py-2 rounded-lg bg-violet-600/90 text-white text-sm font-semibold" href="week1.html">📘 Week 1</a>
+        <a class="block px-3 py-2 rounded-lg bg-white/6 transition flex items-center gap-3 text-sm font-medium text-slate-100" href="week2.html">🧩 Week 2</a>
+        <a class="block px-3 py-2 rounded-lg hover:bg-white/5 transition flex items-center gap-3 text-sm font-medium text-slate-100" href="week3.html">🎨 Week 3</a>
+        <!-- add other weeks similarly -->
+      </nav>
+    </aside>
+
+    <!-- Main content -->
+    <main class="md:col-span-2">
+      <div class="rounded-3xl bg-gradient-to-r from-slate-900/60 via-slate-800/40 to-transparent border border-slate-700/40 p-10 shadow-xl">
+        <h1 class="text-3xl sm:text-4xl font-extrabold text-white mb-4">Week 2 — Zelfstandige Verdieping en Conceptselectie</h1>
+
+        <div class="prose prose-invert max-w-none text-slate-200">
+          <p>
+            Aangezien er geen les was, is deze week gebruikt voor individuele reflectie op de schetsen van Week 1. De focus verschoof van het verzamelen van ideeën naar het kritisch beoordelen ervan. Je hebt de 9 ruwe schetsen geëvalueerd om de meest geschikte concepten voor de treinschermen te identificeren.
+          </p>
+          <p>
+            Het doel was het selecteren en verfijnen van de 2 à 3 sterkste concepten op basis van leesbaarheid, informatiestroom en potentiële gebruikerservaring. Dit zelfstandige denkwerk heeft gediend als de brug tussen de creatieve brainstorm en de gestructureerde uitwerking. Deze geselecteerde ideeën zijn nu klaar om in de volgende fase gedigitaliseerd te worden.
+          </p>
+
+          <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="p-4 bg-white/5 rounded-lg border border-white/5">
+              <h3 class="font-semibold text-white">Acties</h3>
+              <ul class="mt-2 list-disc list-inside text-slate-300">
+                <li>Selecteren van 2–3 kernconcepten</li>
+                <li>Focussen op leesbaarheid en UX</li>
+                <li>Voorbereiden op digitalisering in Figma</li>
+              </ul>
+            </div>
+            <div class="p-4 bg-white/5 rounded-lg border border-white/5">
+              <h3 class="font-semibold text-white">Next steps</h3>
+              <p class="text-slate-300 mt-2">Begin met low-fidelity wireframes in Week 3 en test leesbaarheid op kleine schermen.</p>
+            </div>
+          </div>
+        </div>
+
+        <footer class="mt-8 text-sm text-slate-400">© BP — Prototyping weken</footer>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

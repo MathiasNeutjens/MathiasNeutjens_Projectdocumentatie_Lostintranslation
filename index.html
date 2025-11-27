@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Modern overzicht met mooie typografie en overzichtelijke navigation" />
+  <title>BP — Prototyping weken</title>
+
+  <!-- Google font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link href="./dist/output.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="stylesheet" href="assets/flexboxes.css">
+  <link rel="stylesheet" href="assets/nav.css">
+  <link rel="stylesheet" href="assets/typography.css">
+  <style>
+    :root {
+      --accent: #7c3aed;
+      --muted: #94a3b8;
+    }
+    html, body { height: 100%; }
+    body {
+      font-family: 'Poppins', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg, #0f172a 0%, #071024 70%);
+      -webkit-font-smoothing:antialiased;
+      color: #e6eef6;
+    }
+    a { text-decoration: none; }
+  </style>
+</head>
+<body class="antialiased">
+  <div class="min-h-screen max-w-5xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+    <!-- Left: navigation (blijft) -->
+    <aside class="md:col-span-1 bg-gradient-to-br from-slate-800/60 via-slate-900/40 to-transparent rounded-2xl p-6 border border-slate-700/40 shadow-lg sticky top-8">
+      <div class="flex items-center gap-3 mb-6">
+        <div class="w-10 h-10 bg-gradient-to-tr from-violet-500 to-pink-500 rounded-lg flex items-center justify-center text-white font-bold shadow">BP</div>
+        <div>
+          <h2 class="text-xl font-semibold">BP — Prototyping</h2>
+          <p class="text-xs text-slate-400">Kies een week om te beginnen</p>
+        </div>
+      </div>
+
+      <nav class="space-y-2">
+        <a class="block px-3 py-2 rounded-lg hover:bg-white/5 transition flex items-center gap-3 text-sm font-medium text-slate-100" href="index.html">🏠 Home</a>
+        <a class="block px-3 py-2 rounded-lg hover:bg-white/5 transition flex items-center gap-3 text-sm font-medium text-slate-100" href="week1.html">📘 Week 1</a>
+        <a class="block px-3 py-2 rounded-lg hover:bg-white/5 transition flex items-center gap-3 text-sm font-medium text-slate-100" href="week2.html">🧩 Week 2</a>
+        <a class="block px-3 py-2 rounded-lg hover:bg-white/5 transition flex items-center gap-3 text-sm font-medium text-slate-100" href="week3.html">🎨 Week 3</a>
+        <a class="block px-3 py-2 rounded-lg hover:bg-white/5 transition flex items-center gap-3 text-sm font-medium text-slate-100" href="week4.html">⚙️ Week 4</a>
+        <a class="block px-3 py-2 rounded-lg hover:bg-white/5 transition flex items-center gap-3 text-sm font-medium text-slate-100" href="week5.html">🔭 Week 5</a>
+        <a class="block px-3 py-2 rounded-lg hover:bg-white/5 transition flex items-center gap-3 text-sm font-medium text-slate-100" href="week6.html">🧪 Week 6</a>
+        <a class="block px-3 py-2 rounded-lg hover:bg-white/5 transition flex items-center gap-3 text-sm font-medium text-slate-100" href="week7.html">🚀 Week 7</a>
+        <a class="block px-3 py-2 rounded-lg hover:bg-white/5 transition flex items-center gap-3 text-sm font-medium text-slate-100" href="week8.html">🔧 Week 8</a>
+        <a class="block px-3 py-2 rounded-lg hover:bg-white/5 transition flex items-center gap-3 text-sm font-medium text-slate-100" href="week9.html">📦 Week 9</a>
+        <a class="block px-3 py-2 rounded-lg hover:bg-white/5 transition flex items-center gap-3 text-sm font-medium text-slate-100" href="week10.html">🏁 Week 10</a>
+      </nav>
+
+      <div class="mt-6 pt-4 border-t border-slate-700/30 text-sm text-slate-400">
+        Tip: iedere week bevat prototyping-opdrachten en voorbeelden — open een week en begin meteen.
+      </div>
+    </aside>
+
+    <!-- Middle / centre: focus area (eenvoudig en zonder extra info) -->
+    <main class="md:col-span-2 flex items-center justify-center">
+      <div class="w-full">
+        <div class="rounded-3xl bg-gradient-to-r from-slate-900/60 via-slate-800/40 to-transparent border border-slate-700/40 p-10 shadow-xl text-center">
+          <h1 class="text-3xl sm:text-4xl font-extrabold text-white">Focus op prototyping</h1>
+          <p class="mt-4 text-slate-300 max-w-2xl mx-auto">De inhoud van deze site draait alleen om de weekpagina's — daar vind je de opdrachten, voorbeelden en prototyping-oefeningen. Gebruik de links aan de linkerzijde om een week te kiezen en direct aan de slag te gaan.</p>
+
+          <div class="mt-8 grid grid-cols-2 sm:grid-cols-3 gap-3 max-w-md mx-auto">
+            <a class="px-3 py-2 rounded-lg bg-violet-600/90 hover:bg-violet-500 text-white text-sm font-semibold transition" href="week1.html">Week 1</a>
+            <a class="px-3 py-2 rounded-lg bg-violet-600/80 hover:bg-violet-500 text-white text-sm font-semibold transition" href="week2.html">Week 2</a>
+            <a class="px-3 py-2 rounded-lg bg-violet-600/70 hover:bg-violet-500 text-white text-sm font-semibold transition" href="week3.html">Week 3</a>
+            <a class="px-3 py-2 rounded-lg bg-violet-600/60 hover:bg-violet-500 text-white text-sm font-semibold transition" href="week4.html">Week 4</a>
+            <a class="px-3 py-2 rounded-lg bg-violet-600/50 hover:bg-violet-500 text-white text-sm font-semibold transition" href="week5.html">Week 5</a>
+            <a class="px-3 py-2 rounded-lg bg-violet-600/40 hover:bg-violet-500 text-white text-sm font-semibold transition" href="week6.html">Week 6</a>
+          </div>
+        </div>
+
+        <footer class="mt-8 text-sm text-slate-500 text-center">
+          © BP — Prototyping weken
+        </footer>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
